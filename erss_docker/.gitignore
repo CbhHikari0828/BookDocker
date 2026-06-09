@@ -1,0 +1,7 @@
+# Docker volumes and data
+mysql_data/
+redis_data/
+minio_data/
+
+# Exported images
+*.tar
